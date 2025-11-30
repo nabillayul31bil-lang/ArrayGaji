@@ -21,13 +21,10 @@ public class ArrayGaji {
             //Menentukan index array berdasarkan golongan
             if (golongan.equals("A")) {
                 indexGol = 0;
-           
             }else if (golongan.equals("B")) {
                 indexGol = 1;
-
             }else if (golongan.equals("C")) {
                 indexGol = 2;
-
             }else {
                 System.out.println("Golongan Tidak Valid");
                 return;
